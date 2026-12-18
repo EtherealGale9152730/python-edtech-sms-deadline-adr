@@ -1,0 +1,19 @@
+# python-edtech-sms-deadline-adr
+
+> Typed Python SMS deadline reminders with locally approved course templates and signatures.
+
+## What this repository proves
+
+User outcome: A focused architecture decision and runnable typed workflow for approved course deadline reminders.
+Use case: edtech-sms-reminders
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.batch.send`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_course_deadline_sms.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
